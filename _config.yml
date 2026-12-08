@@ -1,3 +1,4 @@
+
 title: Mustafa Alper Ataş
 email: alper_atas07@hotmail.com
 description: >-
@@ -6,9 +7,9 @@ description: >-
 theme: minima
 
 header_pages:
-- about.md
-- topic.md
-- blog.md
+  - about.md
+  - topic.md
+  - blog.md
 
 plugins:
   - jekyll-feed

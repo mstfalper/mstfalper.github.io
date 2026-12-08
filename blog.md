@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Blog
@@ -13,9 +12,8 @@ As a Computer Engineering student, I find this topic very interesting. Before le
 
 In my opinion, software developers should always think about the future. Modern 64-bit systems can avoid this problem, but some older devices still need updates. We should not only focus on today's problems. We must also prepare for possible problems in the future. I think this topic shows us that small mistakes in software can have serious results. Good software design matters.
 
----
-
 **Sources:**
+
 - [Bitsight – The Year 2038 Problem](https://www.bitsight.com/blog/what-is-y2k38-problem)
 - [The Year 2038 Problem](https://y2038problem.com/)
 

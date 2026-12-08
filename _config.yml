@@ -6,9 +6,9 @@ description: >-
 theme: minima
 
 header_pages:
-  - about.md
-  - topic.md
-  - blog.md
+- about.md
+- topic.md
+- blog.md
 
 plugins:
   - jekyll-feed
